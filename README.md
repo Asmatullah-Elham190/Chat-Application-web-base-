@@ -1,2 +1,2 @@
-# Chat-Application-web-base-
-Modern and responsive chat application frontend built for real-time messaging, clean UI, and smooth user experience.
+# real-time-chat-frontend
+This project is a fully responsive chat application frontend designed with a focus on performance, usability, and clean interface design. It supports real-time messaging UI components, modern layouts, and scalable structure for easy integration with backend APIs. The codebase is organized, developer-friendly, and suitable for learning, customization, or production-level chat systems. Ideal for developers who want a professional chat interface template or a solid starting point for messaging platforms
